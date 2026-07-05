@@ -150,8 +150,16 @@ git commit -m "Initial commit — Medicaid Success full stack"
 Create a repo on GitHub, then:
 
 ```powershell
-git remote add origin https://github.com/YOUR_USER/medicaid-success.git
+git remote add origin https://github.com/edzelgo/medicaid-success.git
 git branch -M main
+git push -u origin main
+```
+
+Or create via browser: https://github.com/new?name=medicaid-success&description=Medicaid+eligibility+portal+and+CRM — **do not** add README/license (this repo already has them).
+
+Then:
+
+```powershell
 git push -u origin main
 ```
 
