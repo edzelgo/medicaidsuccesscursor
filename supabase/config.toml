@@ -1,0 +1,17 @@
+project_id = "medicaid-success"
+
+# Invoked by Make.com / cron with the service-role key — not by end users.
+[functions.check-application]
+verify_jwt = false
+
+[functions.chatbot]
+verify_jwt = false
+
+[functions.extract-document]
+verify_jwt = false
+
+[functions.summarize-case]
+verify_jwt = false
+
+[functions.escalation-cron]
+verify_jwt = false
